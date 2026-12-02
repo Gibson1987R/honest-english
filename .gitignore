@@ -3,3 +3,6 @@ node_modules/
 *.log
 .vscode/
 .idea/
+
+# Neurona de memoria local (no forma parte del proyecto)
+/honest-english.md
